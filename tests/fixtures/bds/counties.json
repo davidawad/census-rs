@@ -1,0 +1,8 @@
+[["NAME","YEAR","ESTABS_ENTRY_RATE","ESTABS_EXIT_RATE","JOB_CREATION_RATE","JOB_DESTRUCTION_RATE","NET_JOB_CREATION_RATE","ESTAB","state","county"],
+["Alpha County, Exampleland","2022","9.0","6.0","12.0","10.0","2.0","900","99","001"],
+["Alpha County, Exampleland","2023","9.5","6.5","13.5","10.5","3.0","950","99","001"],
+["Beta County, Exampleland","2023",null,null,null,null,null,null,"99","002"],
+["Beta County, Exampleland","2022","8.0","7.0","11.0","9.0","2.0","400","99","002"],
+["Gamma County, Exampleland","2019","7.0","7.5","10.0","10.5","-0.5","120","99","003"],
+["Delta County, Exampleland","2023",null,null,null,null,null,null,"99","004"],
+["Delta County, Exampleland","2022",null,null,null,null,null,null,"99","004"]]
